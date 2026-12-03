@@ -27,7 +27,7 @@ Profissional da área de tecnologia com atuação voltada para infraestrutura co
 - **[Chat em Tempo Real](https://github.com/WilberGabrielexe/chat-tempo-real)**  
   Aplicação web de comunicação instantânea desenvolvida com Node.js, WebSockets e persistência de dados em JSON.
 
-- **[EcoTech TGA](https://github.com/WilberGabrielexe/Projeto-Ecotec)**  
+- **[EcoTech TGA](https://github.com/WilberGabrielexe/Projeto-Ecotech)**  
   Plataforma web de extensão universitária voltada à conscientização ambiental, mapeamento de pontos de coleta e painel administrativo integrado ao Google Sheets.
 
 - **Guias & Automação de TI**  
